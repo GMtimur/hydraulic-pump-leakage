@@ -1,0 +1,17 @@
+.venv/
+venv/
+.env*
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+*.log
+~$*
+
+/data/*.zip
+!/data/hydraulics.zip
+/data/*.tmp
